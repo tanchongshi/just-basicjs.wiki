@@ -1,4 +1,5 @@
-`// 使用原生js 封装ajax
+<pre>
+// 使用原生js 封装ajax
 // 兼容xhr对象
 function createXHR(){
   if(typeof XMLHttpRequest != "undefined"){ // 非IE6浏览器
@@ -87,4 +88,8 @@ html.onclick = function(){
     },
     "async" : false
   });
-}`
+}
+</pre>
+
+
+[来源](http://www.tuicool.com/articles/v2YBFrF)
