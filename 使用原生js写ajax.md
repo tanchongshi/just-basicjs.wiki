@@ -1,5 +1,5 @@
 
-// 使用原生js 封装ajax
+    // 使用原生js 封装ajax
     // 兼容xhr对象
     function createXHR(){
       if(typeof XMLHttpRequest != "undefined"){ // 非IE6浏览器
