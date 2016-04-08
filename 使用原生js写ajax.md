@@ -1,4 +1,4 @@
-<pre>
+<blockquote>
 // 使用原生js 封装ajax
 // 兼容xhr对象
 function createXHR(){
@@ -89,7 +89,6 @@ html.onclick = function(){
     "async" : false
   });
 }
-</pre>
-
+</blockquote>
 
 [来源](http://www.tuicool.com/articles/v2YBFrF)
